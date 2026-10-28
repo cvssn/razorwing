@@ -13,3 +13,6 @@ node_modules
 
 # opencode
 /opencode.json
+
+# yarn
+/.yarn

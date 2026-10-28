@@ -1,0 +1,8 @@
+# arquivo editorconfig mais relevante
+root = true
+
+# newlines em estilo unix com uma nova linha no final de cada arquivo
+[*]
+end_of_line = lf
+trim_trailing_whitespace = true
+insert_final_newline = true
