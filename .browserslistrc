@@ -1,0 +1,20 @@
+#
+# este arquivo mira o set de navegador "widely available" da web
+# platform baseline: as versões do navegador antigas o suficiente
+# para suportar features de plataforma web que estiveram estáveis
+# entre o set de navegador core (chrome, edge, firefox, e safari,
+# ambos em desktop e mobile) pelos últimos 30 meses.
+#
+# veja: https://webstatus.dev/?q=baseline_status%3Awidely para
+# mais detalhes.
+#
+# sem uma data, o set é computado do dia da build, então o mesmo
+# commit compila os diferentes assets em dias diferentes.
+# keeps::updatebrowserslistbaselinedate move a data adiante a
+# cada mês.
+#
+# para ver quais navegadores isto aqui mira, vá aqui:
+# https://browsersl.ist/#q=baseline+widely+available+on+2026-10-01
+#
+
+baseline widely available on 2026-10-01
