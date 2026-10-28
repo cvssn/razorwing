@@ -1,0 +1,15 @@
+# arquivos gerados pelo macos
+.DS_Store
+
+# claude code
+/.claude
+
+# eslint
+.eslintcache
+eslint-report.html
+
+# node.js
+node_modules
+
+# opencode
+/opencode.json
