@@ -1,0 +1,171 @@
+---
+# configuração base de markdownlint
+#
+# configuração estendida do markdownlint em doc/.markdownlint/
+#
+# para explicação de cada regra, veja:
+# https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+
+config:
+  # primeiro, definir como padrão
+  default: true
+
+  # configuração por regra em ordem alfabética
+  code-block-style:                    # md046
+    style: "fenced"
+  emphasis-style: false                # md049
+  header-style:                        # md003
+    style: "atx"
+  hr-style:                            # md035
+    style: "---"
+  line-length:                         # md013
+    code_blocks: false
+    tables: false
+    headings: true
+    heading_line_length: 100
+    line_length: 800
+  no-duplicate-heading:                # md024
+    siblings_only: true
+  no-emphasis-as-heading: false        # md036
+  no-inline-html: false                # md033
+  no-trailing-punctuation:             # md026
+    punctuation: ".,;:!。，；：！"
+  no-trailing-spaces: false            # md009
+  ol-prefix:                           # md029
+    style: "one"
+  reference-links-images: false        # md052
+  ul-style:                            # md004
+    style: "dash"
+  table-column-style: false            # md060
+
+  # manter este item por último por conta do tamanho
+  proper-names:                              # md044
+    code_blocks: false
+    html_elements: false
+    names:
+      [
+        "Akismet",
+        "Alertmanager",
+        "AlmaLinux",
+        "API",
+        "Asana",
+        "Auth0",
+        "Azure",
+        "Bamboo",
+        "Bitbucket",
+        "Bugzilla",
+        "CAS",
+        "CentOS",
+        "Consul",
+        "Debian",
+        "DevOps",
+        "Docker",
+        "DockerSlim",
+        "Elasticsearch",
+        "Facebook",
+        "fastlane",
+        "fluent-plugin-redis-slowlog",
+        "GDK",
+        "Geo",
+        "Git LFS",
+        "git-annex",
+        "git-credential-oauth",
+        "git-sizer",
+        "Git",
+        "Gitaly",
+        "GitHub",
+        "gitlab-duo",
+        "gitlab.vim",
+        "GitLab chart",
+        "GitLab Geo",
+        "GitLab Monitor",
+        "GitLab Operator",
+        "GitLab Pages",
+        "GitLab Rails",
+        "GitLab Runner",
+        "GitLab Shell",
+        "GitLab Workhorse",
+        "GitLab",
+        "Gitleaks",
+        "Gmail",
+        "Google",
+        "Grafana",
+        "Gzip",
+        "Helm",
+        "HipChat",
+        "ID",
+        "IP",
+        "Ingress",
+        "jasmine-jquery",
+        "JavaScript",
+        "Jaeger",
+        "Jenkins",
+        "Jira",
+        "Jira Cloud",
+        "Jira Server",
+        "jQuery",
+        "JSON",
+        "JupyterHub",
+        "Karma",
+        "Kerberos",
+        "Knative",
+        "Kubernetes",
+        "LDAP",
+        "Let's Encrypt",
+        "Markdown",
+        "markdownlint",
+        "Mattermost",
+        "Microsoft",
+        "minikube",
+        "MinIO",
+        "ModSecurity",
+        "Neovim",
+        "NGINX Ingress",
+        "NGINX",
+        "OAuth",
+        "OAuth 2",
+        "OmniAuth",
+        "OpenID",
+        "OpenShift",
+        "PgBouncer",
+        "Postfix",
+        "PostgreSQL",
+        "PowerShell",
+        "Praefect",
+        "Prometheus",
+        "Puma",
+        "puma-worker-killer",
+        "Python",
+        "Rake",
+        "Redis",
+        "Redmine",
+        "reCAPTCHA",
+        "Ruby",
+        "runit",
+        "Salesforce",
+        "SAML",
+        "Sendmail",
+        "Sentry",
+        "Service Desk",
+        "Sidekiq",
+        "Shibboleth",
+        "Slack",
+        "SMTP",
+        "SpotBugs",
+        "SSH",
+        "Tiller",
+        "Tiptap",
+        "TOML",
+        "Trello",
+        "Trello Power-Ups",
+        "TypeScript",
+        "Twitter",
+        "Ubuntu",
+        "Ultra Auth",
+        "Unicorn",
+        "unicorn-worker-killer",
+        "URL",
+        "WebdriverIO",
+        "YAML",
+        "YouTrack"
+      ]
