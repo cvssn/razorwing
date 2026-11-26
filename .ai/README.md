@@ -28,3 +28,16 @@ este diretório contém arquivos de instruções de agente ia modular para o pro
   skills -> ../.claude/skills   # link simbólico, então outros agentes, como o duo e opencode escolhem
                                 # skills no início da sessão
 ```
+
+## como as instruções são carregadas
+
+- **`agents.md` root**: a seção context loading roteia tipos de tasks para os módulos temáticos elaborados manualmente (`.ai/git.md`, `.ai/merge-requests.md`, `.ai/ci-cd.md`) e aponta para o trabalho específico de domínio na skill `razorwing-coding-principles`.
+- **`agents.md` escopados em diretório**: arquivos em diretórios alvo (e.g., `doc/agents.md`, `workhorse/agents.md`) fornecem guias específicos de diretório. funciona com qualquer ferramenta ia que respeite arquivos `agents.md` escopados em diretório.
+- **claude code**: utiliza a skill de escopo de projeto em `.claude/skills/razorwing-coding-principles/skill.md`, auto-descoberto em `.claude/skills/`.
+- **opencode e outras ferramentas que reconhecem o arquivo agents.md**: utiliza o mesmo arquivo via o link simbólico `.agents/skills`, que aponta para `.claude/skills`. sem segunda cópia para manter em sincronia.
+
+## skills compartilhadas do claude code
+
+skills são auto-descobertas pelo claude code à partir do diretório `.claude/skills/` no root do projeto — **não requer passo de instalação**. após a clonagem, cada skill commitada estará imediatamente disponível. o mesmo diretório é exposto para outras ferramentas via o link simbólico `.agents/skills`.
+
+`.claude/` é ignorado pelo git no root do projeto, então as skills compartilhadas são commitadas com `git add --force` — a mesma pattern utilizada para tudo em `.ai/`. veja `.claude/skills/readme.md` para o layout e convenções de diretório.
