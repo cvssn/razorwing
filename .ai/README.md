@@ -41,3 +41,40 @@ este diretório contém arquivos de instruções de agente ia modular para o pro
 skills são auto-descobertas pelo claude code à partir do diretório `.claude/skills/` no root do projeto — **não requer passo de instalação**. após a clonagem, cada skill commitada estará imediatamente disponível. o mesmo diretório é exposto para outras ferramentas via o link simbólico `.agents/skills`.
 
 `.claude/` é ignorado pelo git no root do projeto, então as skills compartilhadas são commitadas com `git add --force` — a mesma pattern utilizada para tudo em `.ai/`. veja `.claude/skills/readme.md` para o layout e convenções de diretório.
+
+### sobreposições pessoais
+
+para personalizar uma skill compartilhada para si mesmo sem tocar na versão do time, crie uma cópia de **nível pessoal** com o mesmo nome de skill no seu diretório home:
+
+```
+~/.claude/skills/<nome>/skill.md
+```
+
+o claude code resolve skills de mesmo nome em diferentes níveis com base na precedência:
+
+> empresa > pessoal > projeto
+
+uma skill de nível pessoal toma precedência sobre um commitado de nível de projeto neste repositório. veja a documentação do claude code sobre [onde as skills vivem e como a precedência funciona](https://code.claude.com/docs/en/skills#where-skills-live) para tabela completa.
+
+> **por que não "sobrepor" no nível de projeto editando o arquivo diretamente no local?** os arquivos de nível de projeto em `.claude/skills/` são localizados pelo git via `git add --force`. uma vez que o path é localizado, `.gitignore` não o protege mais: editando a cópia da árvore de trabalho é uma mudança não-commitada ordinária, e qualquer futuro `git pull` que avançar o mesmo path é recusado com `error: your local changes ... would be overwritten by merge` até que você commite, stash, ou descarte. utilize o path de nível pessoal — é um arquivo diferente, então o git nunca verá um conflito e a regra de precedência do claude code escolherá sua versão.
+
+## adicionando arquivos de instruções pessoais
+
+crie qualquer arquivo `.md` em `.ai/` — isso será ignorado pelo git automaticamente:
+
+```shell
+# exemplo: adicione preferências de teste pessoais
+
+echo "# minhas notas de teste" > .ai/meu-teste.md
+```
+
+se desejar, você pode criar esses arquivos em um projeto controlado na fonte separado, e symlinkar eles neste repositório.
+
+## commitando novos módulos compartilhados
+
+para adicionar um novo módulo compartilhado em que todos os contribuidores tenham benefício:
+
+1. crie o arquivo em `.ai/` (e.g., `.ai/novo-modulo.md`)
+2. adicione-o à força: `git add --force .ai/novo-modulo.md`
+3. referencie-o em `agents.md`
+4. faça o commit
