@@ -36,7 +36,9 @@ config:
   reference-links-images: false        # md052
   ul-style:                            # md004
     style: "dash"
+  table-column-count: false            # md056, reforçado por rumdl
   table-column-style: false            # md060
+  table-pipe-style: false              # md055, reforçado por rumdl
 
   # manter este item por último por conta do tamanho
   proper-names:                              # md044
