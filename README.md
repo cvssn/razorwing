@@ -31,4 +31,4 @@ há três edições do razorwing:
 
 ## licenciamento
 
-consule o arquivo [license](https://github.com/cvssn/razorwing/LICENSE) para obter informações sobre o licenciamento referente aos arquivos neste repositório.
+consulte o arquivo [license](https://github.com/cvssn/razorwing/LICENSE) para obter informações sobre o licenciamento referente aos arquivos neste repositório.
