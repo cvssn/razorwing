@@ -1,12 +1,33 @@
+#
+# o editorconfig é um formato de arquivo de configuração semelhante ao
+# formato ini (.editorconfig) e um conjunto de integrações para
+# editores, utilizados para manter a consistência dos estilos de
+# codificação entre diferentes editores de texto, ides e colaboradores.
+#
+# ele ajuda a manter estilos de codificação consistentes para vários
+# desenvolvedores que trabalham no mesmo projeto, utilizando diferentes
+# editores e ides. consiste em um formato de arquivo para definir
+# estilos de codificação e em uma coleção de plugins para editores de
+# texto, que permitem que esses editores leiam o formato de arquivo e
+# sigam os estilos definidos.
+#
+# os arquivos do editorconfig são de fácil leitura e funcionam muito bem
+# com sistemas de controle de versão.
+#
+# para mais detalhes sobre o editorconfig, veja:
+# https://editorconfig.org/
+#
+
 # arquivo editorconfig mais relevante
 root = true
 
-# newlines em estilo unix com uma nova linha no final de cada arquivo
+# quebras de linha no estilo unix no final de cada arquivo
 [*]
 end_of_line = lf
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# corresponde a múltiplos arquivos usando a notação de chaves
 [*.{json,yaml,yml}]
 indent_size = 2
 
