@@ -1,0 +1,58 @@
+/*
+ * fonte variável - inter
+ *
+ * uso:
+ * - html { font-family: 'Razorwing Sans', sans-serif; }
+ */
+@font-face {
+    font-family: 'Razorwing Sans';
+    font-weight: 100 900;
+    font-display: swap;
+    font-style: normal;
+
+    /* stylelint-disable-next-line property-no-unknown */
+    font-named-instance: 'Regular';
+
+    src: url('razorwing-sans/RazorwingSans.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Razorwing Sans';
+    font-weight: 100 900;
+    font-display: swap;
+    font-style: italic;
+
+    /* stylelint-disable-next-line property-no-unknown */
+    font-named-instance: 'Regular';
+
+    src: url('razorwing-sans/RazorwingSans-Italic.woff2') format('woff2');
+}
+
+/*
+ * fonte monoespaçada - razorwing mono
+ *
+ * uso:
+ * - html { font-family: 'Razorwing Mono', monospace; }
+ */
+@font-face {
+    font-family: 'Razorwing Mono';
+    font-weight: 100 900;
+    font-display: swap;
+    font-style: normal;
+
+    src: url('razorwing-mono/RazorwingMono.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Razorwing Mono';
+    font-weight: 100 900;
+    font-display: swap;
+    font-style: italic;
+
+    src: url('razorwing-mono/RazorwingMono-Italic.woff2') format('woff2');
+}
+
+// essa não é a melhor solução, mas é necessária para uma mini correção.
+* {
+    font-variant-ligatures: none;
+}
