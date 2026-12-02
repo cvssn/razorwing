@@ -1,61 +1,10 @@
-# arquivos gerados pelo macos
-.DS_Store
-
-# claude code
-/.claude
-
-# eslint
-.eslintcache
-eslint-report.html
-
 # node.js
 node_modules
 package-lock.json
 
-# opencode
-/opencode.
-
-# ruby-lsp
-.index.yml
-
-# vite ruby
-/public/vite*
-
-# vite utiliza dotenv e sugere ignorar arquivos env locais.
-# veja: https://vitejs.dev/guide/env-and-mode.html#env-files
-*.local
-/config/vite.gdk.json
-
 # yarn 4
+.yarn
+/.yarn-cache
 **/.yarn/*
 !**/.yarn/patches
 !**/.yarn/releases
-
-##################
-# resto ignorado #
-##################
-*.log
-*.swp
-*.mo
-*.edit.po
-*.rej
-.dir-locals.el
-.bundle
-.chef
-.directory
-.history
-/.envrc
-/.razorwing_shell_secret
-.idea
-.nova
-/.vscode/*
-/.rbenv-version
-.rbx/
-/.ruby-gemset
-/.ruby-version
-/.tool-versions
-mise.local.toml
-/.rvmrc
-/.secret
-.sass-cache/
-/.vagrant
