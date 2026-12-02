@@ -1,10 +1,8 @@
 ---
-# configuração base de markdownlint
-#
-# configuração estendida do markdownlint em doc/.markdownlint/
 #
 # para explicação de cada regra, veja:
 # https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+#
 
 config:
   # primeiro, definir como padrão
