@@ -1,20 +1,29 @@
 #
-# este arquivo mira o set de navegador "widely available" da web
-# platform baseline: as versões do navegador antigas o suficiente
-# para suportar features de plataforma web que estiveram estáveis
-# entre o set de navegador core (chrome, edge, firefox, e safari,
-# ambos em desktop e mobile) pelos últimos 30 meses.
+# browserslist é uma ferramenta de configuração utilizada para o
+# compartilhamento de versões de navegadores e do node.js — que servem
+# como alvo — entre ferramentas de build, bundlers, linters e
+# compiladores front-end.
 #
-# veja: https://webstatus.dev/?q=baseline_status%3Awidely para
-# mais detalhes.
+# este arquivo tem como alvo o conjunto de navegadores definidos como
+# "amplamente disponível" (widely available) de acordo com a web platform
+# baseline: versões de navegadores antigas o suficiente para oferecer
+# suporte à recursos da plataforma web que permanecem estáveis no
+# principal conjunto de navegadores (chrome, edge, firefox e safari,
+# tanto para desktop quanto para dispositivos móveis) há pelo menos
+# 30 meses.
 #
-# sem uma data, o set é computado do dia da build, então o mesmo
-# commit compila os diferentes assets em dias diferentes.
-# keeps::updatebrowserslistbaselinedate move a data adiante a
-# cada mês.
+# para mais detalhes como referência, veja:
+# https://web-platform-dx.github.io/baseline/
 #
-# para ver quais navegadores isto aqui mira, vá aqui:
+# sem uma data, o conjunto é calculado a partir do dia da compilação;
+# portanto, o mesmo commit resulta em artefatos diferentes em dias
+# diferentes. keeps::updatebrowserslistbaselinedate move a data adiante
+# à cada mês.
+#
+# para checagem de navegadores compatíveis com esta baseline, veja:
 # https://browsersl.ist/#q=baseline+widely+available+on+2026-10-01
+#
+# data: 1° de outubro de 2026
 #
 
 baseline widely available on 2026-10-01
